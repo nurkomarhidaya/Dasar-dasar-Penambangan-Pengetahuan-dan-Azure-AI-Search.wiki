@@ -2,14 +2,6 @@ Welcome to the Dasar-dasar-Penambangan-Pengetahuan-dan-Azure-AI-Search wiki!
 
 Gunakan Azure AI Search untuk membuat data Anda dapat dicari.
 
-# Tujuan pembelajaran
-Dalam modul ini, Anda akan:
-
-* Jelajahi Azure AI Search
-* Membuat indeks Azure AI Search
-* Mengimpor data ke indeks
-* Kueri indeks Azure AI Search
-
 # Perkenalan
 
 Pertimbangkan kapan orang perlu membaca beberapa halaman dokumen secara manual untuk mendapatkan informasi. Bagaimana cara mereka dapat mencari informasi itu dengan lebih cepat? Modul ini membahas cara meningkatkan kecepatan pengambilan informasi dan mendapatkan wawasan baru.

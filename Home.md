@@ -18,5 +18,21 @@ Dalam modul ini, Anda akan:
 * Menjelaskan tujuan penyimpanan pengetahuan
 * Memahami cara membuat dan mengkueri indeks penelusuran
 
+![image](https://github.com/user-attachments/assets/ce9c94c4-25f1-4085-a22b-4aa0af4fc4c0)
+
+# Ringkasan
+
+Dalam modul ini, Anda menjelajahi Azure AI Search, solusi Platform as a Service (PaaS) Microsoft yang menyediakan infrastruktur dan alat untuk menciptakan pengalaman pencarian yang dapat diskalakan dan kaya. Modul ini memberikan gambaran umum tentang bagaimana alur pengindeksan Azure AI Search menyerap data tidak terstruktur, menserialkan informasi dalam JSON, melakukan pengayaan AI, dan membawa data ke indeks pencarian.
+
+Kesimpulan lain termasuk memahami hubungan antara desain indeks dan kueri, dengan skema indeks menentukan kemungkinan kueri. Anda juga mempelajari bagaimana wizard Impor data portal Microsoft Azure dapat digunakan untuk mengotomatiskan pengindeksan. Setelah membaca modul ini, Anda dapat memahami bagaimana Azure AI Search menyederhanakan pencarian wawasan dari semua jenis media.
+
+Bacaan Tambahan:
+
+1. [Dokumentasi Pencarian Azure AI](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)
+2. [Apache Lucene - Ikhtisar](https://lucene.apache.org/core/)
+3. [Azure AI Search - Alur Pengindeksan](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview)
+4. [Azure AI Search - Desain Kueri](https://learn.microsoft.com/en-us/azure/search/query-simple-syntax)
+5. [Menerapkan penambangan pengetahuan dengan Azure AI Search](https://learn.microsoft.com/en-us/training/paths/implement-knowledge-mining-azure-cognitive-search/)
+
 
 
